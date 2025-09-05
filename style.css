@@ -1,0 +1,648 @@
+*{
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #4D79BF;
+    align-items: center;
+    justify-content: center;
+}
+.londrina-solid-thin {
+  font-family: "Londrina Solid", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.londrina-solid-light {
+  font-family: "Londrina Solid", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.londrina-solid-regular {
+  font-family: "Londrina Solid", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.londrina-solid-black {
+  font-family: "Londrina Solid", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.libre-caslon-text-regular {
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.libre-caslon-text-bold {
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.libre-caslon-text-regular-italic {
+  font-family: "Libre Caslon Text", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.lilita-one-regular {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.licorice-regular {
+  font-family: "Licorice", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+ /* Text Logo */
+.logo {
+    font-size: 35px;
+    margin: -25px;
+    font-family: "Licorice", cursive;
+    color: white;
+}
+ /* Navbar Menu*/
+.menu ul{
+    margin: 0px;
+    padding: 5px;
+    background: none;
+    display: block;
+    font-size: 22px;
+}
+.menu ul li{
+    list-style: none;
+    display: inline-block;
+}
+.menu ul li a{
+    display: block;
+    text-decoration: none;
+    padding: 20px;
+    color: #dddd;
+}
+.menu ul li a:hover{
+    display: block;
+    color: white;
+    background-color: #6d717b;
+}
+.menu ul li .totalproject{
+    display: none;
+}
+.menu ul li:hover .totalproject{
+    display: block;
+    background: #222A3B;
+    position: absolute;
+    padding: 10px;
+}
+.menu ul li:hover .totalproject li{
+    display: block;
+}
+.menu ul li:hover .totalproject li a{
+    padding: 10px;
+    border-radius: 10%;
+    margin-bottom: 5px;
+}
+.menu ul li:hover .totalproject li a:hover{
+    background: #6d717b;
+}
+.menu{
+    margin-left: 40%;
+    text-align: center; 
+}
+ /* Navbar */
+.navbar {
+    width: 100%;
+    box-sizing: border-box;
+    height: 70px;
+    background-color: #222A3B;
+    display: flex;
+    position: fixed;
+    top: 0%;
+    z-index: 1;
+}
+.navbar img{
+    width: 50px;
+    margin-left: 0;
+    position: relative; left: 80%;
+    display: flexbox;
+    justify-content: right;
+    top: -65px;
+    margin-left: 25px;
+}
+.navbar .insta:hover{
+    background-color: #6d717b;
+    border-radius: 29%;
+    height: auto;
+}
+.navbar .github:hover{
+    background-color: #6d717b;
+    border-radius: 55%;
+    height: auto;
+}
+.navbar p{
+    padding-left: 50px;
+}
+
+.navbar ul{
+    display: flex;
+}
+ /* Judul */
+.judul{
+    font-family: "Lilita One", sans-serif;
+    color: white;
+    font-size: 38px;
+    margin-top: 130px;
+    padding: 16px;
+    text-align: center;
+}
+.judul h6{
+    font-size: 25px;
+}
+.judul button{
+background-color: #2D4D80;
+color: white;
+font-size: 0px;
+cursor: pointer;
+border-radius: 5%;
+border: 5px solid #6281B2;
+width: 40px;
+height: 40px;
+font-family: "Lilita One", sans-serif;
+transition: width 1.50s, height 1.50s, transform 1.50s, font 2s;
+}
+.judul button:hover{
+background-color: #7396cd;
+color: white;
+border: 5px solid #a7bcdd;
+width: 255px;
+height: 60px;
+transform: rotate(360deg);
+font-size: 40px;
+}
+ /* OMBAKKAOKFIAKJKAGJAL */
+.wavehead{
+    min-height: 100px;
+    padding-bottom: 50px;
+    background: linear-gradient(#7396cd, #0E1B36);
+    position: relative;
+    display: block;
+    margin-top: 250px;
+}
+.wave1{
+    background-color: #7396cd;
+    min-height: auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 10000px 1500px;
+    transform: rotate(25deg);
+    display: block;
+    position: relative;
+    left: -50px;
+    top: -80px;
+}
+.wave2{
+    background-color: #4D79BF;
+    min-height: auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 10000px 1500px;
+    transform: rotate(25deg);
+    display: block;
+    position: relative;
+    left: 110px;
+    top: -80px;
+    margin-top: -150px;
+}
+.wave3{
+    background-color: #7396cd;
+    min-height: auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 10000px 1500px;
+    transform: rotate(30deg);
+    display: block;
+    position: relative;
+    left: 265px;
+    top: -75px;
+    margin-top: -140px;
+}
+.wave4{
+    background-color: #4D79BF;
+    min-height: auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 10000px 1500px;
+    transform: rotate(25deg);
+    display: block;
+    position: relative;
+    left: 433px;
+    top: -80px;
+    margin-top: -148px;
+}
+.wave5{
+    background-color: #7396cd;
+    min-height: auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 10000px 1500px;
+    transform: rotate(15deg);
+    position: relative;
+    left: 570px;
+    top: -75px;
+    margin-top: -138px;
+    overflow: hidden;
+}
+.wave7{
+    background-color: #4D79BF;
+    min-height: auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 10000px 1500px;
+    transform: rotate(22deg);
+    display: block;
+    position: relative;
+    left: 745px;
+    top: -80px;
+    margin-top: -200px;
+}
+.wave8{
+    background-color: #7396cd;
+    min-height: auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 10000px 1500px;
+    transform: rotate(15deg);
+    display: block;
+    position: relative;
+    left: 860px;
+    top: -75px;
+    margin-top: -125px;
+}
+.wave9{
+    background-color: #4D79BF;
+    min-height: auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 10000px 1500px;
+    transform: rotate(20deg);
+    display: block;
+    position: relative;
+    left: 1004.4px;
+    top: -80px;
+    margin-top: -150px;
+}
+.wave10{
+    background-color: #7396cd;
+    min-height: auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 10000px 1500px;
+    transform: rotate(1deg);
+    position: relative;
+    left: 1111px;
+    top: -75px;
+    margin-top: -110px;
+}
+ /* Foto muka orang jelek */
+ .about{
+    display: block;
+    text-align: center;
+    justify-content: center;
+    margin-right: auto;
+    margin-left: auto;
+ }
+.about img {
+    background-color: #222A3B;
+    width: 25%;
+    margin: 463px auto;
+    margin-top: 550px;
+    margin-bottom: 0;
+    padding: 10px;
+    border-radius: 15%;
+}
+ /* About */
+.about h1{
+    text-align: center;
+    font-size: 75px;
+    padding-top: 0;
+    color: white;
+}
+.about p{
+    color: white;
+    font-size: 25px;
+    width: 50%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 150px;
+}
+.skillpage{
+    font-family: "Libre Caslon Text", serif;
+    font-weight: 500;
+    color: white;
+    font-size: 13px;
+    text-align: center;
+    background-color: #222a3b82;
+}
+#skill{
+    font-size: 60px;
+    padding-top: 70px;
+}
+.skill{
+    display: block;
+    text-align: center;
+    padding-top: 5  0px;
+    padding: 30px auto;
+    margin: auto;
+}
+.skill img{
+    border-radius: 11%;
+}
+.skillatas{
+    display: flex;
+}
+.skilltengah{
+    display: flex;
+}
+.skillbawah{
+    display: flex;
+}
+.skill p{
+    width: 250px;
+}
+
+.project{
+    font-family: "Libre Caslon Text", serif;
+    font-weight: 500;
+    color: white;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 110px;
+}
+.project1{
+    font-size: 80px;
+    padding-top: 70px;
+    background-color: #222a3b82;
+}
+.project1 h1{
+    font-size: 60px;
+}
+.project1 p{
+    color: white;
+    font-size: 20px;
+    width: 50%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 25px;
+}
+.prot img{
+    margin-top: 150px;
+}
+.prot{
+    flex: auto;
+    display: flexbox;
+    text-align: center;
+    width: 250px;
+    height: 150px;
+    transition: width 1.20s, height 1.20s;
+}
+.prot:hover{
+    width: 350px;
+    height: 250px;
+}
+.moonc{ 
+    width: 250px;
+    height: 150px;
+    transition: width 1.20s, height 1.20s;
+}
+.moonc:hover{
+    width: 350px;
+    height: 250px;
+}
+.project button{
+    background-color: #2D4D80;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 5%;
+    border: 5px solid #6281B2;
+    margin-bottom: 80px;
+    width: 180px;
+    height: 40px;
+    font-family: "Lilita One", sans-serif;
+    transition: width 0.50s, height 0.50s, font 0.50s;
+}
+.project button:hover{
+    background-color: #7396cd;
+    color: white;
+    border: 5px solid #a7bcdd;
+    width: 200px;
+    height: 50px;
+    font-size: 25px;
+}
+.project2{
+    margin-top: 110px;
+    font-size: 80px;
+    padding-top: 70px;
+    background-color: #222a3b82;
+}
+.project2 h1{
+    font-size: 60px;
+}
+.project2 p{
+    color: white;
+    font-size: 20px;
+    width: 50%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 25px;
+}
+.komi{
+    width: 250px;
+    height: 150px;
+    transition: width 1.20s, height 1.20s;
+}
+.komi:hover{
+    width: 350px;
+    height: 250px;
+}
+.komias{
+    width: 250px;
+    height: 150px;
+    transition: width 1.20s, height 1.20s
+}
+.komias:hover{
+    width: 350px;
+    height: 250px;
+}
+.project3{
+    margin-top: 110px;
+    font-size: 80px;
+    padding-top: 70px;
+    background-color: #222a3b82;
+}
+.project3 h1{
+    font-size: 60px;
+}
+.project3 p{
+    color: white;
+    font-size: 20px;
+    width: 50%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 25px;
+}
+.biod{
+    width: 250px;
+    height: 150px;
+    transition: width 1.20s, height 1.20s;
+}
+.biod:hover{
+    width: 350px;
+    height: 250px;
+}
+.biodhtl{
+    width: 250px;
+    height: 150px;
+    transition: width 1.20s, height 1.20s;
+}
+.biodhtl:hover{
+    width: 350px;
+    height: 250px;
+}
+.project4{
+    margin-top: 110px;
+    font-size: 80px;
+    padding-top: 70px;
+    background-color: #222a3b82;
+}
+.project4 h1{
+    font-size: 60px;
+}
+.project4 p{
+    color: #7396cd;
+    font-size: 50px;
+    width: 50%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 25px;
+}
+.contact{
+    text-align: center;
+    margin-top: 400px;
+    padding: auto;
+    color:white;
+}
+.contact h1{
+    font-size: 45px;
+    color: white;
+}
+textarea{
+    resize: none;
+}
+.contact input, textarea{
+    display: flex;
+    margin-right: auto;
+    margin-left: auto;
+    width: 50%;
+    background-color: rgba(255,  255, 255, 0);
+    border-style: none;
+    border: 5px solid #7396cd;
+    margin-bottom: 250px;
+    color: white;
+    font-family: "Lilita One", sans-serif;
+    font-size: 20px;
+}
+::placeholder{
+    color: #6281B2;
+}
+.contact input{
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+} 
+.contact button{
+    background-color: #2D4D80;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 5%;
+    border: 5px solid #6281B2;
+    margin-top: -300px;
+    margin-right: auto;
+    width: 180px;
+    height: 40px;
+    font-family: "Lilita One", sans-serif;
+    transition: width 0.50s, height 0.50s, font 0.50s;
+}
+.contact button:hover{
+    background-color: #7396cd;
+    color: white;
+    border: 5px solid #a7bcdd;
+    width: 200px;
+    height: 45px;
+    font-size: 25px;
+}
+
+.download a{
+    text-decoration: none;
+    font-style: none;
+    list-style-type: none;
+}
+.download button{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    font-style: none;
+    text-decoration: none;
+    background-color: #2D4D80;
+    color: white;
+    font-size: 50px;
+    cursor: pointer;
+    border-radius: 5%;
+    border: 5px solid #6281B2;
+    margin-top: -150px;
+    margin-bottom: 150px;
+    width: 380px;
+    height: 90px;
+    font-family: "Lilita One", sans-serif;
+    transition: width 0.50s, height 0.50s, font 0.50s;
+}
+.download button:hover{
+    background-color: #7396cd;
+    color: white;
+    border: 5px solid #a7bcdd;
+    width: 400px;
+    height: 100px;
+    font-size: 60px;
+}
+.texts h1{
+    color: white;
+    text-align: center;
+    font-family: "Londrina Solid", sans-serif; 
+}
+
+.footer{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    padding-bottom: 10px;
+    background-color: #324056;
+    padding-top: 55px;
+    z-index: 1;
+}
+.footer img{
+    width: 60px;
+    margin: 20px;
+}
